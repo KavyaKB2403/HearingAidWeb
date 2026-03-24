@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Hearing Assist</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <h1>🎧 Hearing Assist</h1>
+
+    <!-- STATUS -->
+    <p id="status">Status: Stopped</p>
+
+    <!-- START / STOP -->
+    <div class="controls">
+      <button id="startBtn" class="start">▶ Start</button>
+      <button id="stopBtn" class="stop">⏹ Stop</button>
+    </div>
+
+    <!-- MODES -->
+    <div class="card">
+      <h2>⚡ Modes</h2>
+      <div class="modes">
+        <button onclick="setMode('conversation')">🗣 Talk</button>
+        <button onclick="setMode('tv')">📺 TV</button>
+        <button onclick="setMode('outdoor')">🌳 Outdoor</button>
+      </div>
+    </div>
+
+    <!-- VOLUME -->
+    <div class="card">
+      <h2>🔊 Volume</h2>
+      <input type="range" id="volume" min="0" max="5" step="0.1" value="1">
+    </div>
+
+    <!-- EQUALIZER -->
+    <div class="card">
+      <h2>🎚️ Sound Control</h2>
+
+      <label>Low</label>
+      <input type="range" id="bass" min="-20" max="30" value="0">
+
+      <label>Voice Clarity</label>
+      <input type="range" id="mid" min="-20" max="40" value="5">
+
+      <label>Sharpness</label>
+      <input type="range" id="treble" min="-20" max="35" value="0">
+    </div>
+
+    <!-- SMART -->
+    <div class="card">
+      <h2>🤖 Smart Features</h2>
+      <button id="autoBtn">Auto Volume</button>
+      <button id="speechBtn">Speech Focus</button>
+    </div>
+
+    <p class="hint">📌 Keep phone near speaker for best clarity</p>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
